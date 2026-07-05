@@ -12,7 +12,7 @@ Currently @ **NZeroC AI**, building Edge AI infrastructure.
 
 ```yaml
 building:
-  - Mocket
+  - Tradexcel
   - Argus
   - Nizen
 
