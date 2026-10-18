@@ -8,13 +8,16 @@
 
 Building software that survives beyond the demo.
 
-Currently @ **NZeroC AI**, building Edge AI infrastructure.
+**Open for Any Opportunities**
+
+prev @ **NZeroC AI**, building Edge AI infrastructure.
 
 ```yaml
 building:
   - Tradexcel
+  - HobbyHive
   - Argus
-  - Nizen
+  - MarkForge
 
 exploring:
   - Cybersecurity Engineering
