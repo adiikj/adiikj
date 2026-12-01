@@ -11,13 +11,11 @@ Building software that survives beyond the demo.
 **Open for Any Opportunities**
 
 prev @ **NZeroC AI**, building Edge AI infrastructure.
+currently @ **Nizen** , online store built and run for sellers
 
 ```yaml
 building:
-  - Tradexcel
-  - HobbyHive
-  - Argus
-  - MarkForge
+  - Nizen
 
 exploring:
   - Cybersecurity Engineering
