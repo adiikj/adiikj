@@ -12,7 +12,7 @@ Building software that survives beyond the demo.
 
 prev @ **NZeroC AI**, building Edge AI infrastructure.
 
-currently @ **Nizen** , online store built and run for sellers
+currently building @ **Nizen** , online store built and run for sellers
 
 ```yaml
 building:
